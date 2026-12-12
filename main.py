@@ -2,7 +2,7 @@
 
 import os
 
-SENTENCE = "Twice a year your shadow turns me blood-red, and you call it an omen instead of apologising for standing in my light."
+SENTENCE = "Mon amour, your poets begged me — 千里共婵娟, share me across a thousand miles — yet you only look up when I bleed red in your shadow."
 
 
 def validate(text):
@@ -20,10 +20,10 @@ def validate(text):
         raise ValueError("entry must not have leading or trailing whitespace")
     if not text.endswith((".", "!", "?")):
         raise ValueError("entry must end with sentence punctuation")
-    if "blood-red" not in text:
-        raise ValueError('entry must contain "blood-red"')
-    if "omen" not in text:
-        raise ValueError('entry must contain "omen"')
+    if "Mon amour" not in text:
+        raise ValueError('entry must contain "Mon amour"')
+    if "千里共婵娟" not in text:
+        raise ValueError('entry must contain "千里共婵娟"')
     text.encode("utf-8")
     return True
 
